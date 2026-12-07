@@ -1,6 +1,8 @@
 # agent-refs
 
 Real examples for coding agents to copy from: code files, whole codebases, UI screens, mobile screens and titles. An agent reads the matching shelf **before** it works, so its first attempt looks like good work instead of generic AI output.
+Guide: https://app.paradev.com/page/agent-refs-99zbd0
+
 
 Each entry is the real thing: a vendored source file, a screenshot or a verbatim title. It comes with a source link and a *Look at* line naming what to copy. Every shelf opens with an **Avoid** list of common AI giveaways, each with its fix.
 
